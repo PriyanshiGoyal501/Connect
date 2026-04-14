@@ -1,0 +1,14 @@
+{
+  "name": "streaminapp",
+  "version": "1.0.0",
+  "description": "steam == videocalling\r avatar placeholder api= for random image generation",
+  "main": "index.js",
+  "scripts": {
+    "build": "cd backend && npm install && cd ../frontend && npm install && npm run build",
+    "start": "cd backend && npm run start"
+
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
